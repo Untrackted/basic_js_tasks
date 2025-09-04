@@ -1,0 +1,44 @@
+:root {
+    --radius: 8px;
+    --greyF8: #f8f8f8;
+    --greyEa: #eaeaea;
+    --greyCf: #cfcfcf;
+    --grey9: #999999;
+    --grey6: #666666;
+    --white: #ffffff;
+    --black: #000000;
+    --turquoise: #cff4fc;
+    --yellow: #fff3cd;
+    --pink: #f8d7da;
+    --green: #63cb11;
+    --purple: #cb11ab;
+    --blue: #005bff;
+    --blueDark: #1150cb;
+    --transparentWhite06: rgba(255, 255, 255, .6);
+    --transparentWhite085: rgba(255, 255, 255, .85);
+    --transparentGrey015: rgba(0, 0, 0, .15);
+    --transparentBlack085: rgba(0, 0, 0, .85);
+    --transparentRed01: rgba(255, 0, 70, .1);
+    --thin: 400;
+    --regular: 500;
+    --bold: 600;
+    --zIndexHidden: -1;
+    --zIndexDefault: 0;
+    --zIndexFirstLayer: 1;
+    --zIndexSecondLayer: 10;
+    --zIndexOverlay: 100;
+    --zIndexHigherPriority: 1000;
+}
+
+body {
+    display: block;
+    margin: 8px;
+}
+
+.block {
+    width: 512px;
+    height: 512px;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+}
